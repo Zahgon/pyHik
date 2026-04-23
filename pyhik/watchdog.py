@@ -21,18 +21,12 @@ class Watchdog(object):
 
     def start(self):
         """ Starts the watchdog timer. """
-        self._timer = Timer(self.time, self.handler)
-        self._timer.daemon = True
-        self._timer.start()
-        return
+        pass
 
     def pet(self):
         """ Reset watchdog timer. """
-        self.stop()
-        self.start()
-        return
+        pass
 
     def stop(self):
         """ Stops the watchdog timer. """
-        if self._timer is not None:
-            self._timer.cancel()
+        pass
